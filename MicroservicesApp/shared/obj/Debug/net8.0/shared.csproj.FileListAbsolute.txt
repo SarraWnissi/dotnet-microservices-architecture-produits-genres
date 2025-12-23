@@ -1,0 +1,11 @@
+C:\Users\L'EXPERT\source\repos\MicroservicesApp\shared\bin\Debug\net8.0\shared.deps.json
+C:\Users\L'EXPERT\source\repos\MicroservicesApp\shared\bin\Debug\net8.0\shared.dll
+C:\Users\L'EXPERT\source\repos\MicroservicesApp\shared\bin\Debug\net8.0\shared.pdb
+C:\Users\L'EXPERT\source\repos\MicroservicesApp\shared\obj\Debug\net8.0\shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\L'EXPERT\source\repos\MicroservicesApp\shared\obj\Debug\net8.0\shared.AssemblyInfoInputs.cache
+C:\Users\L'EXPERT\source\repos\MicroservicesApp\shared\obj\Debug\net8.0\shared.AssemblyInfo.cs
+C:\Users\L'EXPERT\source\repos\MicroservicesApp\shared\obj\Debug\net8.0\shared.csproj.CoreCompileInputs.cache
+C:\Users\L'EXPERT\source\repos\MicroservicesApp\shared\obj\Debug\net8.0\shared.dll
+C:\Users\L'EXPERT\source\repos\MicroservicesApp\shared\obj\Debug\net8.0\refint\shared.dll
+C:\Users\L'EXPERT\source\repos\MicroservicesApp\shared\obj\Debug\net8.0\shared.pdb
+C:\Users\L'EXPERT\source\repos\MicroservicesApp\shared\obj\Debug\net8.0\ref\shared.dll
